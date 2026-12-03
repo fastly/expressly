@@ -35,6 +35,12 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
+      announcementBar: {
+        id: "no-longer-maintained",
+        content:
+          'expressly is no longer maintained. We recommend <a href="https://hono.dev/">Hono</a> with <a href="https://www.npmjs.com/package/@fastly/hono-fastly-compute">@fastly/hono-fastly-compute</a>. <a href="https://www.fastly.com/blog/hono-on-fastly-compute-express-style-experience-edge">Read the blog post</a>.',
+        isCloseable: false,
+      },
       colorMode: {
         respectPrefersColorScheme: true,
       },

@@ -1,6 +1,11 @@
 # expressly
 Express-style router for Fastly Compute.
 
+> [!IMPORTANT]
+> **expressly is no longer maintained.** We recommend [Hono](https://hono.dev/) for new and existing Fastly Compute apps.
+> Hono gives you an Express-style experience on Fastly Compute. To use it, install [`@fastly/hono-fastly-compute`](https://www.npmjs.com/package/@fastly/hono-fastly-compute).
+> To learn more, read [Hono on Fastly Compute: an Express-style experience at the edge](https://www.fastly.com/blog/hono-on-fastly-compute-express-style-experience-edge).
+
 ## Using expressly
 
 [Check out the docs](https://expressly.edgecompute.app/).
